@@ -1,0 +1,5 @@
+streamlit>=1.51
+plotly>=5.24
+fpdf2>=2.8
+# Rechenkern in Rust, als fertiges Linux-Wheel aus der GitHub-CI. Unter Windows und macOS wird er lokal gebaut (README).
+schachkern @ https://github.com/sebastianhanisch-net/schachkern/releases/download/v0.3.0/schachkern-0.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64"

@@ -1,0 +1,26 @@
+Schachfiguren „cburnett“ (wK.svg … bP.svg), der Standardsatz auf Lichess
+
+Urheber: Colin M.L. Burnett (https://en.wikipedia.org/wiki/User:Cburnett)
+
+Die Dateien stammen unverändert aus https://github.com/lichess-org/lila, Stand 04c1b027cd1e7bd9b38f0c098d0cc099fa07648a,
+Ordner public/piece/cburnett (dort unter GPLv2+ geführt). Der Urheber gibt die Figuren auf Wikimedia Commons wahlweise unter
+GFDL, BSD oder GPL frei (z. B. https://commons.wikimedia.org/wiki/File:Chess_klt45.svg, für alle zwölf Figuren ebenso).
+Hier werden sie unter der BSD-Lizenz genutzt:
+
+Copyright (c) Colin M.L. Burnett
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following
+conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of Colin M.L. Burnett nor the names of its contributors may be used to endorse or promote products derived
+   from this software without specific prior written permission.
+
+This software is provided by Colin M.L. Burnett "as is" and any express or implied warranties, including, but not limited to,
+the implied warranties of merchantability and fitness for a particular purpose are disclaimed. In no event shall Colin M.L.
+Burnett be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not
+limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however
+caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise)
+arising in any way out of the use of this software, even if advised of the possibility of such damage.
